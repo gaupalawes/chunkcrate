@@ -1,9 +1,5 @@
-# BlueFM gitignore
-storage/.fm_tmp/
-storage/.fm_auth.json
+# ChunkCrate gitignore
 storage/*
-!storage/index.html
-!storage/.htaccess
 
 # Environment & temporary files
 *.tmp

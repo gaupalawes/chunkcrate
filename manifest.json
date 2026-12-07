@@ -1,15 +1,14 @@
 {
-  "name": "ChunkCrate - File Manager",
+  "name": "ChunkCrate",
   "short_name": "ChunkCrate",
-  "description": "Lightweight, secure, and modern chunked web file manager for desktop and mobile.",
+  "description": "Self-hosted multi-user web file manager with 2MB chunked uploads.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "display_override": ["standalone", "minimal-ui", "window-controls-overlay"],
   "orientation": "any",
-  "background_color": "#0f172a",
-  "theme_color": "#4f46e5",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
   "categories": ["productivity", "utilities"],
   "icons": [
     {
@@ -35,29 +34,6 @@
       "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
-    }
-  ],
-  "screenshots": [
-    {
-      "src": "assets/images/screenshot_1.png",
-      "sizes": "1366x660",
-      "type": "image/png",
-      "form_factor": "wide",
-      "label": "ChunkCrate Dashboard"
-    }
-  ],
-  "shortcuts": [
-    {
-      "name": "Files",
-      "short_name": "Files",
-      "description": "Open ChunkCrate File Manager",
-      "url": "./",
-      "icons": [
-        {
-          "src": "assets/icons/icon-192.png",
-          "sizes": "192x192"
-        }
-      ]
     }
   ]
 }
